@@ -1,0 +1,7 @@
+{
+  "package": "moviego-pro-portable",
+  "target": "MovieGO",
+  "version": "v2.5.3",
+  "arch": "x86_64",
+  "salt": "1d2048"
+}
