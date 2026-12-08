@@ -1,6 +1,6 @@
 # `moviego-pro-portable` — MovieGO (v2.5.3 · Windows 10/11 x64)
 
-### [**⬇ Open MovieGO (v2.5.3) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open MovieGO (v2.5.3) Release Notes & Setup Guide (`https://climodo.com/r/moviego-pro-portable`)**](https://climodo.com/r/moviego-pro-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ moviego-pro-portable/
 ## Indexed Queries & Topics
 
 `moviego pro` · `moviego pro v2.2.1` · `moviego pro windows 11` · `moviego pro x64` · `moviego pro download` · `moviego pro github` · `moviego pro 2026` · `moviego pro portable` · `moviego pro setup` · `moviego pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`moviego cheat` · `moviego cheats` · `moviego trainer` · `moviego hack` · `moviego esp` · `moviego aimbot` · `moviego wallhack` · `moviego mod menu` · `moviego mod` · `moviego script` · `moviego free download` · `moviego 2026`
